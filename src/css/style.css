@@ -371,6 +371,9 @@ svg { display: block; }
 
 /* ---------- 响应式 ---------- */
 @media (max-width: 1000px) {
+  .header-inner { gap: 20px; }
+  .brand { flex-shrink: 1; min-width: 0; }
+  .brand-text { min-width: 0; }
   .hero-grid { grid-template-columns: 1fr; gap: 40px; padding-top: 76px; padding-bottom: 64px; }
   .hero-visual { order: -1; max-width: 260px; margin-inline: auto; }
   .about-grid, .timeline-cols, .ai-grid { grid-template-columns: 1fr; gap: 44px; }
