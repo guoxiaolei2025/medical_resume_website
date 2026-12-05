@@ -15,6 +15,17 @@ npm run preview
 
 语言切换：右上角「中 / EN」，或用 `?lang=en` 直接进入英文版，选择记入 `localStorage`。
 
+## GitHub Pages 发布
+
+站点由 `.github/workflows/deploy.yml` 自动发布：推送到 `main` 即触发 `npm ci → npm run build → deploy-pages`，无需手动上传 `dist/`。
+
+- 站点地址：`https://guoxiaolei2025.github.io/medical_resume_website/`
+- 项目站点带 `/<repository>/` 子路径。`vite.config.js` 从 `PAGES_BASE` 读取 `actions/configure-pages` 输出的 `base_path`，避免 CSS/JS/图片回落到域名根而 404；本地开发不设该变量，`base` 保持 `/`。`index.html` 的 favicon 用相对路径 `./favicon.ico`，同理。
+- 绑定自定义域名后 `base_path` 会变为 `/`，无需改代码；CNAME 在仓库 Settings → Pages 配置。
+- 站点以 **GitHub Actions** 为发布源（已通过 API 预设 `build_type: workflow`）。
+
+> ⚠️ **本仓库须保持 public**：GitHub Free 个人账户的 Pages 仅支持公开仓库；改为私有后站点会停止发布（需升级 Pro/Team，或另建公开仓库只放构建产物）。私有仓库发布出的 Pages 站点同样是公开的，只有 Enterprise Cloud 组织才能设私密站点。
+
 ## 目录结构
 
 ```
@@ -26,6 +37,7 @@ src/
   assets/portrait-photo.webp    Hero 白底证件照单圆肖像（当前使用）
   assets/portrait-cartoon.webp  卡通肖像（备用，公众号联动）
   # 两者均由 .workbuddy/tools/prepare_portrait.py 生成
+.github/workflows/deploy.yml   GitHub Pages 自动构建与部署
 public/
   favicon.ico
   robots.txt
