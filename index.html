@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>郭晓磊 · 感染性疾病分子诊断与质量管理专家</title>
+<meta name="description" content="郭晓磊 — 感染性疾病分子诊断与实验室质量管理专家，广州金域医学检验中心中级研发工程师，GB/T 39367-2025 国家标准主要起草人。">
+<meta name="theme-color" content="#0C1F2B">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="./src/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文 / Skip to content</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="返回顶部">
+      <span class="brand-mark" aria-hidden="true">G<span>X</span>L</span>
+      <span class="brand-text">
+        <span class="brand-name" id="brandName"></span>
+        <span class="brand-sub" id="brandSub"></span>
+      </span>
+    </a>
+    <nav class="site-nav" id="siteNav" aria-label="主导航"></nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language / 语言">
+        <button type="button" data-lang="zh" class="is-active">中</button>
+        <span class="lang-divider" aria-hidden="true"></span>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="hero" aria-labelledby="heroTitle">
+    <div class="hero-grid wrap">
+      <div class="hero-copy">
+        <p class="eyebrow" id="heroEyebrow"></p>
+        <h1 class="hero-name" id="heroTitle"></h1>
+        <p class="hero-role" id="heroRole"></p>
+        <div class="hero-rule" aria-hidden="true"></div>
+        <p class="hero-lead" id="heroLead"></p>
+        <div class="hero-current">
+          <span class="hero-current-label" id="heroCurrentLabel"></span>
+          <span class="hero-current-text" id="heroCurrentText"></span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="#portfolio" id="heroCtaPrimary"></a>
+          <a class="btn btn--ghost" href="#contact" id="heroCtaSecondary"></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-portrait">
+          <div class="portrait-frame">
+            <img id="heroPortrait" src="./src/assets/portrait-photo.webp" width="1000" height="1000" alt="" decoding="async" fetchpriority="high">
+          </div>
+        </div>
+        <div class="hero-visual-caption">
+          <span class="hero-visual-line" aria-hidden="true"></span>
+          <span id="heroVisualCaption"></span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="wrap hero-stats-inner" id="heroStats"></div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true"><span id="scrollHint"></span><span class="hero-scroll-line"></span></div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-head-left">
+          <p class="kicker" id="aboutKicker"></p>
+          <h2 class="section-title" id="aboutTitle"></h2>
+        </div>
+        <span class="section-index">01</span>
+      </div>
+      <div class="about-grid">
+        <div class="about-prose" id="aboutProse"></div>
+        <div class="about-focus">
+          <p class="about-focus-label" id="aboutFocusLabel"></p>
+          <ul id="aboutFocus"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-head-left">
+          <p class="kicker" id="timelineKicker"></p>
+          <h2 class="section-title" id="timelineTitle"></h2>
+        </div>
+        <span class="section-index">02</span>
+      </div>
+      <div class="timeline-cols">
+        <div class="timeline-col">
+          <h3 class="col-title" id="educationLabel"></h3>
+          <ol class="tl-list" id="educationList"></ol>
+        </div>
+        <div class="timeline-col">
+          <h3 class="col-title" id="careerLabel"></h3>
+          <ol class="tl-list" id="careerList"></ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="portfolio" aria-labelledby="portfolioTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-head-left">
+          <p class="kicker" id="portfolioKicker"></p>
+          <h2 class="section-title" id="portfolioTitle"></h2>
+        </div>
+        <span class="section-index">03</span>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="筛选成果类别"></div>
+      <div class="work-grid" id="workGrid"></div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="ai" aria-labelledby="aiTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-head-left">
+          <p class="kicker" id="aiKicker"></p>
+          <h2 class="section-title" id="aiTitle"></h2>
+          <p class="ai-lead" id="aiLead"></p>
+        </div>
+        <span class="section-index">04</span>
+      </div>
+      <div class="ai-grid">
+        <div class="ai-panel">
+          <h3 class="ai-panel-title" id="aiPublicLabel"></h3>
+          <ul class="ai-list" id="aiOutputs"></ul>
+        </div>
+        <div class="ai-panel ai-panel--muted">
+          <h3 class="ai-panel-title" id="aiResearchLabel"></h3>
+          <ul class="research-list" id="aiResearch"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="credentials" aria-labelledby="credentialsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-head-left">
+          <p class="kicker" id="credentialsKicker"></p>
+          <h2 class="section-title" id="credentialsTitle"></h2>
+        </div>
+        <span class="section-index">05</span>
+      </div>
+      <div class="cred-grid" id="credGrid"></div>
+    </div>
+  </section>
+
+  <section class="section section--dark contact" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap contact-inner">
+      <p class="kicker" id="contactKicker"></p>
+      <h2 class="contact-title" id="contactTitle"></h2>
+      <p class="contact-note" id="contactNote"></p>
+      <div class="contact-links">
+        <a class="contact-email" id="contactEmail" href="#"></a>
+        <a class="contact-github" id="contactGithub" href="#" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark brand-mark--sm" aria-hidden="true">G<span>X</span>L</span>
+      <span id="footerName"></span>
+    </div>
+    <p class="footer-rights"><span id="footerRights"></span> © <span id="footerYear"></span> <span id="footerName2"></span></p>
+  </div>
+</footer>
+
+<noscript><p style="padding:2rem;text-align:center">本站内容由数据层渲染，请启用 JavaScript。</p></noscript>
+<script type="module" src="./src/js/main.js"></script>
+</body>
+</html>

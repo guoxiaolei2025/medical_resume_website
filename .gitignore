@@ -1,0 +1,34 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 本地工作区数据：含档案原件提取文本（身份证 / 手机号 / 银行卡 / 住址 / 薪酬），
+# 以及备份快照与临时产物 —— 一律不得提交到公开仓库
+.workbuddy/
+# 用户反馈截图（含手写标注），不随代码发布
+docs/20261205问题截图/
+
+# 规格文档含本人明确要求不公开的信息（工作/求职邮箱、兼职单位、
+# 内部任职、外部项目口令与内网描述），公开仓库不发布，仅本地留存
+简历网站信息清单与重构优先级.md

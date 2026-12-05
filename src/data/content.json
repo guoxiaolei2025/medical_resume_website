@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "name": { "zh": "郭晓磊", "en": "Xiaolei Guo" },
+    "title": {
+      "zh": "感染性疾病分子诊断与质量管理专家",
+      "en": "Specialist in Molecular Diagnostics of Infectious Diseases & Laboratory Quality Management"
+    },
+    "tagline": { "zh": "分子诊断 · 质量管理", "en": "Molecular Diagnostics · Quality" },
+    "description": {
+      "zh": "郭晓磊 — 感染性疾病分子诊断与实验室质量管理专家，GB/T 39367-2025 国家标准主要起草人，从事分子诊断方法开发、实验室质量管理与数智化应用。",
+      "en": "Xiaolei Guo — specialist in molecular diagnostics of infectious diseases and laboratory quality management, a principal drafter of GB/T 39367-2025, working on assay development, quality management and applied intelligent systems."
+    },
+    "email": "guoxiaolei666@126.com",
+    "github": "https://github.com/guoxiaolei2025/"
+  },
+  "i18n": {
+    "langZh": "中",
+    "langEn": "EN",
+    "langLabel": { "zh": "语言", "en": "Language" },
+    "heroEyebrow": { "zh": "专业档案", "en": "Professional profile" },
+    "heroPortraitAlt": { "zh": "郭晓磊的圆形职业肖像，着黑色西装、白衬衫与蓝色斜纹领带", "en": "Circular professional portrait of Xiaolei Guo in a black suit, white shirt and blue striped tie" },
+    "heroVisualCaption": { "zh": "郭晓磊 · 分子诊断与质量管理", "en": "XIAOLEI GUO · MOLECULAR DIAGNOSTICS" },
+    "heroCurrent": { "zh": "现任", "en": "Current" },
+    "heroCtaPrimary": { "zh": "查看专业成果", "en": "View selected work" },
+    "heroCtaSecondary": { "zh": "联系我们", "en": "Get in touch" },
+    "scrollHint": { "zh": "向下浏览", "en": "Scroll to explore" },
+    "sectionIndex": { "zh": "目录", "en": "Index" },
+    "aboutLabel": { "zh": "专业概述", "en": "Profile" },
+    "aboutKicker": { "zh": "About", "en": "About" },
+    "focusLabel": { "zh": "专业方向", "en": "Focus areas" },
+    "currentTag": { "zh": "现任", "en": "Current" },
+    "timelineKicker": { "zh": "Education & career", "en": "Education & career" },
+    "timelineLabel": { "zh": "教育与职业轨迹", "en": "Education & career" },
+    "educationLabel": { "zh": "教育", "en": "Education" },
+    "careerLabel": { "zh": "职业", "en": "Career" },
+    "portfolioKicker": { "zh": "Selected work", "en": "Selected work" },
+    "portfolioLabel": { "zh": "专业成果", "en": "Selected work" },
+    "filterAll": { "zh": "全部", "en": "All" },
+    "aiKicker": { "zh": "Intelligent systems & AI", "en": "Intelligent systems & AI" },
+    "aiLabel": { "zh": "数智化产品开发", "en": "Intelligent systems & AI" },
+    "aiPublicLabel": { "zh": "已登记成果", "en": "Registered outputs" },
+    "aiResearchLabel": { "zh": "在研系统", "en": "Systems in progress" },
+    "credentialsKicker": { "zh": "Credentials", "en": "Credentials" },
+    "credentialsLabel": { "zh": "资质与继续教育", "en": "Credentials & continuing education" },
+    "contactKicker": { "zh": "Contact", "en": "Contact" },
+    "contactLabel": { "zh": "联系方式", "en": "Get in touch" },
+    "contactNote": {
+      "zh": "欢迎就分子诊断方法开发、实验室质量管理、标准制定与数智化应用等话题交流。",
+      "en": "Open to conversations on molecular assay development, laboratory quality management, standardisation, and applied intelligent systems."
+    },
+    "emailLabel": { "zh": "邮箱", "en": "Email" },
+    "githubLabel": { "zh": "代码主页", "en": "GitHub" },
+    "footerRights": { "zh": "版权所有", "en": "All rights reserved" }
+  },
+  "nav": [
+    { "id": "about", "label": { "zh": "关于", "en": "About" } },
+    { "id": "timeline", "label": { "zh": "个人经历", "en": "Career" } },
+    { "id": "portfolio", "label": { "zh": "专业成果", "en": "Work" } },
+    { "id": "ai", "label": { "zh": "数智成果", "en": "AI" } },
+    { "id": "credentials", "label": { "zh": "资质能力", "en": "Credentials" } },
+    { "id": "contact", "label": { "zh": "联系方式", "en": "Contact" } }
+  ],
+  "hero": {
+    "lead": {
+      "zh": "十八年专注感染性疾病分子诊断与实验室质量管理，从一线检验技术员成长为研发与标准化工作者。",
+      "en": "Eighteen years in molecular diagnostics of infectious diseases and laboratory quality management — from bench technologist to R&D and standardisation work."
+    },
+    "current": {
+      "zh": "感染性疾病检测中心 常规 PCR 实验室 · 中级研发工程师（2026.01 起）",
+      "en": "Intermediate R&D Engineer, Routine PCR Laboratory, Infectious Disease Testing Center (since Jan 2026)"
+    }
+  },
+  "stats": [
+    { "value": "18", "suffix": "+", "label": { "zh": "年从业", "en": "Years in the field" } },
+    { "value": "1", "suffix": "", "label": { "zh": "项国家标准起草", "en": "National standard drafted" } },
+    { "value": "8", "suffix": "", "label": { "zh": "项专利证书", "en": "Patent certificates" } },
+    { "value": "2", "suffix": "", "label": { "zh": "项软件著作权", "en": "Software copyrights" } }
+  ],
+  "about": {
+    "paragraphs": [
+      {
+        "zh": "2008 年加入广州金域医学检验中心有限公司，长期从事感染性疾病分子诊断方法开发、基因扩增实验室运营与学科质量管理，并利用数智化手段优化实验室技术和质量管理效率；研究方向聚焦 HBV、HCV、HPV 等病原体的分子检测方法研究与流行病学。",
+        "en": "Joined Guangzhou KingMed Diagnostics in 2008. Long-standing work in molecular assay development for infectious diseases, operation of gene amplification laboratories and discipline-level quality management, applying intelligent systems to improve laboratory technology and quality efficiency; research focuses on molecular detection methods and epidemiology of HBV, HCV and HPV."
+      },
+      {
+        "zh": "作为 GB/T 39367-2025 主要起草人参与国家标准制定；累计取得 4 项发明专利、4 项实用新型专利证书、2 项软件著作权，发表论文约 11 篇（含共同第一作者与通信作者），并参与《诊断微生物学的先进技术》译著。",
+        "en": "Principal drafter of GB/T 39367-2025. Holder of 4 invention patents and 4 utility model certificates, 2 registered software copyrights, and approximately 11 publications including co-first-author and corresponding-author papers; contributor to a translated monograph on advanced diagnostic microbiology."
+      }
+    ],
+    "focus": [
+      { "zh": "感染性疾病分子诊断方法研究", "en": "Molecular diagnostic method development for infectious diseases" },
+      { "zh": "实验室质量管理与标准化", "en": "Laboratory quality management & standardisation" },
+      { "zh": "数智化创新项目规划及开发", "en": "Planning & development of digital/AI initiatives" }
+    ]
+  },
+  "education": [
+    {
+      "period": "2000.09 – 2005.07",
+      "degree": { "zh": "预防医学 本科 / 医学学士", "en": "B.Med. in Preventive Medicine" },
+      "org": { "zh": "郑州大学医学院（公共卫生学院）", "en": "Zhengzhou University School of Medicine" }
+    },
+    {
+      "period": "2005.09 – 2008.07",
+      "degree": { "zh": "病原生物学 硕士 / 医学硕士", "en": "M.Med. in Pathogen Biology" },
+      "org": { "zh": "广东药学院（现广东药科大学）", "en": "Guangdong Pharmaceutical University" }
+    }
+  ],
+  "career": [
+    {
+      "period": "2008.07 – 2016.09",
+      "role": { "zh": "检验技术员 / 授权签字人 / 质量监督员", "en": "Laboratory Technician / Authorised Signatory / Quality Supervisor" },
+      "org": { "zh": "分子感染室（原基因诊断室）", "en": "Molecular Infectious Diseases Laboratory" },
+      "note": { "zh": "一线检验与质量体系基础工作", "en": "Bench diagnostics and quality-system groundwork" }
+    },
+    {
+      "period": "2016.10 – 2021.07",
+      "role": { "zh": "技术副主管 → 技术主管", "en": "Deputy Technical Supervisor → Technical Supervisor" },
+      "org": { "zh": "实验诊断部基因室 / 基因扩增实验室", "en": "Gene Amplification Laboratory, Department of Laboratory Medicine" },
+      "note": { "zh": "实验室日常运营、学科发展与质量管理", "en": "Daily operations, discipline development, and quality management" }
+    },
+    {
+      "period": "2021.08 – 2025.12",
+      "role": { "zh": "学科主任", "en": "Discipline Lead" },
+      "org": { "zh": "感染性疾病检测中心 研发创新部", "en": "R&D & Innovation Department, Infectious Disease Testing Center" },
+      "note": { "zh": "分子诊断项目开发、数智化创新项目规划及开发；牵头集团常规基因专业组工作（兼职）", "en": "Assay development and digital/AI initiative planning; leading the group-level routine gene speciality team (concurrent role)" }
+    },
+    {
+      "period": "2026.01 – 至今",
+      "current": true,
+      "role": { "zh": "中级研发工程师", "en": "Intermediate R&D Engineer" },
+      "org": { "zh": "感染性疾病检测中心 常规 PCR 实验室", "en": "Routine PCR Laboratory, Infectious Disease Testing Center" },
+      "note": { "zh": "学科质量管理、数字化产品开发（AI 智能体）", "en": "Discipline-level quality management; digital product development (AI agents)" }
+    }
+  ],
+  "portfolio": {
+    "categories": [
+      { "id": "standard", "label": { "zh": "国家标准", "en": "National standard" } },
+      { "id": "patent", "label": { "zh": "专利", "en": "Patents" } },
+      { "id": "software", "label": { "zh": "软件著作权", "en": "Software copyrights" } },
+      { "id": "paper", "label": { "zh": "学术论文", "en": "Publications" } },
+      { "id": "honor", "label": { "zh": "荣誉奖项", "en": "Honors" } },
+      { "id": "book", "label": { "zh": "译著", "en": "Book translation" } }
+    ],
+    "items": [
+      {
+        "cat": "standard", "highlight": true,
+        "tag": { "zh": "主要起草人", "en": "Principal drafter" },
+        "title": { "zh": "GB/T 39367-2025", "en": "GB/T 39367-2025" },
+        "subtitle": { "zh": "体外诊断检测系统 基于核酸扩增的病原微生物检测和鉴定程序 实验室质量实践通则", "en": "In vitro diagnostic test systems — Nucleic acid amplification-based detection and identification of pathogenic microorganisms — General practice for laboratory quality" },
+        "meta": { "zh": "发布 2025-10-05 · 实施 2026-05-01 · 等同采用 ISO 17822:2020", "en": "Issued 5 Oct 2025 · Effective 1 May 2026 · Identical to ISO 17822:2020" }
+      },
+      {
+        "cat": "patent",
+        "tag": { "zh": "3 项发明专利", "en": "3 invention patents" },
+        "title": { "zh": "HBV / HCV 耐药突变检测引物、试剂盒与方法", "en": "Primers, kits and methods for detecting HBV / HCV drug-resistance mutations" },
+        "subtitle": { "zh": "ZL 201711105552.9 · ZL 201710373709.X · ZL 201711105543.X", "en": "ZL 201711105552.9 · ZL 201710373709.X · ZL 201711105543.X" },
+        "meta": { "zh": "涵盖 HBV 核苷类似物耐药与 HCV 2a 亚型 NS5B / NS5A 耐药；另获 4 项实用新型专利证书", "en": "Covering HBV nucleoside analogue resistance and HCV genotype 2a NS5B / NS5A resistance; plus 4 utility model certificates" }
+      },
+      {
+        "cat": "patent", "highlight": true,
+        "tag": { "zh": "共同发明人 · 发明专利", "en": "Co-inventor · Invention patent" },
+        "title": { "zh": "PCR 扩增曲线的分析方法、装置、电子设备及存储介质", "en": "Method, apparatus, electronic device and storage medium for PCR amplification curve analysis" },
+        "subtitle": { "zh": "ZL 2025 1 1561266.8 · 授权公告号 CN 121331246 B", "en": "ZL 2025 1 1561266.8 · Publication No. CN 121331246 B" },
+        "meta": { "zh": "授权公告日 2026-07-28 · 证书号第 9144513 号 · 发明人名单列第 4 位", "en": "Granted 28 Jul 2026 · Certificate No. 9144513 · listed 4th among the inventors" }
+      },
+      {
+        "cat": "software", "highlight": true,
+        "tag": { "zh": "2026SR1061752", "en": "2026SR1061752" },
+        "title": { "zh": "SmartCert 医疗器械注册证智能查询分析系统 V1.0", "en": "SmartCert — Intelligent Query & Analysis System for Medical Device Registration Certificates V1.0" },
+        "subtitle": { "zh": "软件著作权 · 2026-10-21 · 软著登字第 18276033 号", "en": "Software copyright · 21 Oct 2026 · Reg. No. 18276033" },
+        "meta": { "zh": "后续持续迭代升级（迭代版本尚未申请软件著作权）", "en": "Continuously iterated since registration (the iterated version is not yet registered for software copyright)" }
+      },
+      {
+        "cat": "software",
+        "tag": { "zh": "2026SR0748827", "en": "2026SR0748827" },
+        "title": { "zh": "HPV 检测报告复测数据提取软件 V1.0", "en": "HPV Report Retest Data Extraction Software V1.0" },
+        "subtitle": { "zh": "软件著作权 · 2026-07-17 · 软著登字第 17963108 号", "en": "Software copyright · 17 Jul 2026 · Reg. No. 17963108" },
+        "meta": { "zh": "著作权人：广州金域医学检验中心有限公司", "en": "Copyright holder: Guangzhou KingMed Diagnostics" }
+      },
+      {
+        "cat": "paper",
+        "tag": { "zh": "共同第一作者", "en": "Co-first author" },
+        "title": { "zh": "Nationwide prevalence of HPV infection and viral genotype distribution in 37 cities in China", "en": "Nationwide prevalence of HPV infection and viral genotype distribution in 37 cities in China" },
+        "subtitle": { "zh": "BMC Infectious Diseases 2015;15:257", "en": "BMC Infectious Diseases 2015;15:257" },
+        "meta": { "zh": "全国 37 城市 HPV 感染与基因型分布", "en": "HPV prevalence and genotype distribution across 37 Chinese cities" }
+      },
+      {
+        "cat": "paper",
+        "tag": { "zh": "通信作者", "en": "Corresponding author" },
+        "title": { "zh": "我国部分地区 HBV 基因型和耐药性分布特点", "en": "Genotype and resistance patterns of HBV in selected regions of China" },
+        "subtitle": { "zh": "中国病原生物学杂志 2021;16(5):570-576", "en": "中国病原生物学杂志 (China) 2021;16(5):570-576" },
+        "meta": { "zh": "共发表论文约 11 篇，集中于 HBV / HCV / HPV 分子诊断与流行病学", "en": "Approximately 11 publications in total, focused on HBV / HCV / HPV molecular diagnostics and epidemiology" }
+      },
+      {
+        "cat": "honor", "highlight": true,
+        "tag": { "zh": "2022.12", "en": "Dec 2022" },
+        "title": { "zh": "董事长特别奖", "en": "Chairman's Special Award" },
+        "subtitle": { "zh": "金域医学 2022 年度 · 与疾病线融合的创新型感染学科团队", "en": "KingMed Diagnostics 2022 · Innovative infectious-disease discipline team" },
+        "meta": { "zh": "另有抗击新冠肺炎疫情先进个人、优秀双创大使、质量评审协作之星等 11 项荣誉", "en": "Plus 11 honours in total, including a COVID-19 response commendation, Innovation Ambassador, and Quality Review Collaboration Award" }
+      },
+      {
+        "cat": "book",
+        "tag": { "zh": "2015", "en": "2015" },
+        "title": { "zh": "《诊断微生物学的先进技术》", "en": "《诊断微生物学的先进技术》 (Chinese translation, Science Press)" },
+        "subtitle": { "zh": "汤一苇主编、吴尚为主译 · 科学出版社", "en": "Chief editor Tang Yiwei, chief translator Wu Shangwei · Science Press" },
+        "meta": { "zh": "2015 年出版 · 参与翻译", "en": "Published 2015 · translation contributor" }
+      }
+    ]
+  },
+  "ai": {
+    "lead": {
+      "zh": "负责数智化创新项目的规划与开发：已登记 2 项软件著作权、取得 1 项 PCR 扩增曲线分析发明专利；QPCR 数据智能分析系统已完成上线启动与实操培训；另有 3 套在研系统分别面向实验室间比对、实验室检测项目管理系统、温湿度数据智能分析系统。",
+      "en": "Responsible for planning and building digital/AI initiatives: two registered software copyrights and one granted invention patent on PCR amplification curve analysis; a QPCR data analysis system has completed rollout and hands-on training; plus three systems in progress covering inter-laboratory comparison, the Laboratory Test-Item Management System and the Temperature & Humidity Data Analysis System."
+    },
+    "outputs": [
+      {
+        "title": { "zh": "SmartCert 医疗器械注册证智能查询分析系统 V1.0", "en": "SmartCert — Intelligent Query & Analysis System for Medical Device Registration Certificates V1.0" },
+        "note": { "zh": "软件著作权 2026SR1061752 · 持续迭代升级", "en": "Software copyright 2026SR1061752 · under continuous iteration" }
+      },
+      {
+        "title": { "zh": "HPV 检测报告复测数据提取软件 V1.0", "en": "HPV Report Retest Data Extraction Software V1.0" },
+        "note": { "zh": "软件著作权 2026SR0748827", "en": "Software copyright 2026SR0748827" }
+      },
+      {
+        "title": { "zh": "QPCR 数据智能分析系统（一期）", "en": "QPCR Data Intelligent Analysis System (Phase I)" },
+        "note": { "zh": "发明专利 ZL 2025 1 1561266.8 · 授权公告日 2026-07-28 · 共同发明人", "en": "Invention patent ZL 2025 1 1561266.8 · Granted 28 Jul 2026 · co-inventor" }
+      }
+    ],
+    "research": [
+      {
+        "name": "ILCMS",
+        "desc": { "zh": "实验室间比对管理系统：面向集团至科室四级组织，覆盖计划审批、样本发放与接收、结果上报、三档统计判读、比对报告与总结、纠正闭环全流程；目前处于灰度测试阶段。", "en": "Inter-laboratory comparison management: a full-cycle workflow from plan approval, sample distribution and receipt, result submission and three-tier statistical evaluation to reports, summaries and corrective-action closure; currently in a limited (canary) rollout test." }
+      },
+      {
+        "name": "LTIMS",
+        "desc": { "zh": "实验室检测项目管理系统：检测项目、试剂与设备台账及三者关联管理；持续核验注册证合规状态并预警，配套 AI 说明书解析与月度回顾报告；目前处于灰度测试阶段。", "en": "Laboratory test-item management: linked records for test items, reagents and instruments; continuous compliance monitoring of registration certificates with alerts, AI-based insert parsing and monthly review reports; currently in a limited (canary) rollout test." }
+      },
+      {
+        "name": "TraceTempAI",
+        "desc": { "zh": "温湿度智能监控分析系统：实验室环境数据采集、数据统计、趋势分析与异常提醒，自动输出环境失控纠正报告与温湿度监控月度回顾表。", "en": "Intelligent Temperature & Humidity Monitoring and Analysis System: laboratory environmental data capture, data statistics, trend analysis and anomaly alerts, automatically generating an Environmental Excursion Corrective Report and a Monthly Temperature & Humidity Monitoring Review." }
+      }
+    ]
+  },
+  "credentials": [
+    { "kind": { "zh": "职称", "en": "Professional title" }, "title": { "zh": "微生物检验技术（中级）", "en": "Intermediate Professional Title in Microbiological Laboratory Technology" }, "meta": { "zh": "批准 2015.05.24 · 编号 15218282", "en": "Approved 24 May 2015 · No. 15218282" } },
+    { "title": { "zh": "美国 ASCP 分子生物学技师（MB）", "en": "ASCP Molecular Biology Technologist (MB)" }, "meta": { "zh": "2015", "en": "2015" } },
+    { "title": { "zh": "临床基因扩增检验实验室技术人员上岗证", "en": "Certificate for Clinical Gene Amplification Laboratory Technicians" }, "meta": { "zh": "广东省 · 2015.02.28", "en": "Guangdong Province · 28 Feb 2015" } },
+    { "title": { "zh": "临床基因扩增检验技术实践操作培训合格证", "en": "Practical Training Certificate in Clinical Gene Amplification Techniques" }, "meta": { "zh": "2021.01.20", "en": "20 Jan 2021" } },
+    { "title": { "zh": "大学英语六级 CET-6", "en": "College English Test Band 6 (CET-6)" }, "meta": { "zh": "2005.03.01 签发 · 郑州大学预防医学系 · 教育部高等教育司", "en": "Issued 1 Mar 2005 · Zhengzhou University, Preventive Medicine · Dept. of Higher Education, MOE" } },
+    { "title": { "zh": "金域 AI 能力认证 L1 级", "en": "KingMed AI Capability Certification L1" }, "meta": { "zh": "2026.06.16", "en": "16 Jun 2026" } },
+    { "title": { "zh": "疫情常态化下的医院科研公共平台的规范化管理培训", "en": "Standardised Management of Hospital Research Core Facilities under Routine COVID-19 Prevention" }, "meta": { "zh": "2022.05.20–21 · 广东省医院协会 · 考核合格", "en": "20–21 May 2022 · Guangdong Hospital Association · passed" } },
+    { "title": { "zh": "AI 编程线下实训（2611 期）结业证书", "en": "AI Programming Hands-on Training (Session 2611), Certificate of Completion" }, "meta": { "zh": "2026.11.22 · 武汉橙软教育科技有限公司", "en": "22 Nov 2026 · 武汉橙软教育科技有限公司 (Wuhan, China)" } }
+  ],
+  "contact": {},
+  "footer": {}
+}
